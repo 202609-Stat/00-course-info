@@ -49,6 +49,7 @@ Prof. Teng's recorded lectures on YouTube, by chapter.
 | 12.4 | C12.4 模型診斷 (Model diagnostics) — self-check: https://ars.particify.de/p/41304079/series/Ch12.4%20Model%20diagnostics | 21:30 | https://youtu.be/AOdqN03sHVQ |
 | 12.5 | C12.5 預測區間 (Prediction intervals) — self-check: https://ars.particify.de/p/41304079/series/Ch12.5%20Prediction%20intervals | 18:29 | https://youtu.be/onFoHVDoWhA |
 | 12.6 | C12.6 相關分析 (Correlation analysis) | 21:21 | https://youtu.be/IbcrPiXh_jo |
+| 12.6 | C12.6.2 相關分析：練習題 (practice workbook, two questions) | 4:54 | https://youtu.be/ls8EBbFaGTk |
 | 15.6 | C15.6 Friedman Fr 檢定 (Friedman Fr test) — self-check: https://ars.particify.de/p/41304079/series/Ch15.6%20Friedman%20Fr%20test | 10:45 | https://youtu.be/bXNNChjvoOM |
 | 15.7 | C15.7 等級相關係數 (Rank correlation) — self-check: https://ars.particify.de/p/41304079/series/Ch15.7%20Rank%20correlation | 19:33 | https://youtu.be/1uRgV5Ace1M |
 

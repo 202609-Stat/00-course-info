@@ -118,7 +118,7 @@ Videos: [list-lecture-vedios.md](list-lecture-vedios.md). Practice workbooks: [P
 4. §11.3 Tukey's method
 5. Optional: §10.3 (already taught in class)
 
-### Week 5 (1114)
+### Week 5 (1114). HW-1114 due 1212 23:59
 
 #### In class
 

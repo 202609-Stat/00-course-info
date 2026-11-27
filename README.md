@@ -132,7 +132,7 @@ Videos: [list-lecture-vedios.md](list-lecture-vedios.md). Practice workbooks: [P
 
 1. §12.4 Model diagnostics (模型診斷)
 2. §12.5 Prediction intervals (預測區間)
-3. §12.6 Correlation analysis (相關分析) (video coming soon)
+3. §12.6 Correlation analysis (相關分析)
 4. Optional: §12.1, §12.2 (already taught in class)
 
 ### Week 6 (1128): No class (選舉日)

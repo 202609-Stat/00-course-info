@@ -20,7 +20,7 @@ In the following, I will use § to abbreviate Section.
 - ✅ Week 2 (10/3)
 - 🥳 Week 3 (10/17) Exam 1: Ch 1 to 9
 - ✅ Week 4 (10/31)
-- [ ] Week 5 (11/14)
+- ✅ Week 5 (11/14)
 - ❌ Week 6 (11/28) No Class (選舉日）
 - 🥳 Week 7 (12/12) Exam 2: Ch 10 to 13 — §10.1–10.6, 11.1–11.3, 12.1–12.6, 13.1, 13.2 (not 10.7, 11.4–11.7, 13.3–13.7); t, χ² and F tables are printed on the paper
 - ❌ Week 8 (12/26)  No Class (行憲紀念日）
@@ -113,7 +113,7 @@ Videos: [list-lecture-vedios.md](list-lecture-vedios.md). Practice workbooks: [P
 #### After class ([videos](list-lecture-vedios.md))
 
 1. §10.4 Paired difference
-2. §10.5 One population variance (video coming soon)
+2. §10.5 One population variance
 3. §10.6 Two population variances (confidence interval; hypothesis test)
 4. §11.3 Tukey's method
 5. Optional: §10.3 (already taught in class)
